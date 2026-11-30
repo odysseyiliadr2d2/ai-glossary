@@ -209,19 +209,20 @@
   "cat": "agent",
   "level": 2,
   "easy": "AI와 외부 도구·데이터를 연결하는 표준 규격이다. USB-C처럼 한 번 규격에 맞춰 만들면 여러 AI 앱에서 같은 연결을 재사용할 수 있다.",
-  "deep": "Anthropic이 2024년 11월 공개한 개방형 프로토콜로, 2025년 12월 리눅스 재단 산하 Agentic AI Foundation(AAIF)에 기증되어 중립적 거버넌스 아래에서 관리된다. 클라이언트가 서버에 연결하고, 서버는 도구(tools), 리소스(resources), 프롬프트(prompts)를 노출하며 JSON-RPC 기반으로 통신한다. 2026년 7월 28일 개정 규격에서 초기화 핸드셰이크와 세션을 없앤 무상태(stateless) 구조로 바뀌어 요청마다 프로토콜 버전과 클라이언트 기능을 담고, 장기 작업(Tasks)은 공식 확장으로 분리됐으며 Roots·Sampling·Logging 기능은 폐기 예정(최소 12개월 유예)으로 지정됐다. 로컬(stdio)과 원격(Streamable HTTP) 전송, OAuth 기반 인가를 지원하며, 도구 설명을 통한 프롬프트 인젝션이나 과도한 권한 부여 같은 보안 위험을 별도로 관리해야 한다.",
+  "deep": "Anthropic이 2024년 11월 공개한 개방형 프로토콜로, 2025년 12월 리눅스 재단 산하 Agentic AI Foundation(AAIF)에 기증되어 중립적 거버넌스 아래에서 관리된다. 클라이언트가 서버에 연결하고, 서버는 도구(tools), 리소스(resources), 프롬프트(prompts)를 노출하며 JSON-RPC 기반으로 통신한다. 2026년 7월 28일 개정 규격에서 초기화 핸드셰이크와 세션을 없앤 무상태(stateless) 구조로 바뀌어 요청마다 프로토콜 버전과 클라이언트 기능을 담고, 장기 작업(Tasks)은 공식 확장으로 분리됐으며 Roots·Sampling·Logging 기능은 폐기 예정(최소 12개월 유예)으로 지정됐다. 2026년 1월에는 서버가 대화창 안에 대화형 UI를 띄우는 MCP Apps가 첫 공식 확장으로 채택됐다. 로컬(stdio)과 원격(Streamable HTTP) 전송, OAuth 기반 인가를 지원하며, 도구 설명을 통한 프롬프트 인젝션이나 과도한 권한 부여 같은 보안 위험을 별도로 관리해야 한다.",
   "example": "사내 DW 조회, 문서관리시스템 검색을 각각 MCP 서버로 만들어 두면 여러 AI 클라이언트가 동일한 서버를 그대로 연결해 쓸 수 있다.",
   "related": [
    "mcp-server",
    "mcp-client",
    "tool-use",
    "a2a",
-   "connector"
+   "connector",
+   "mcp-apps"
   ],
   "topic": "agent-tools",
   "added": "2026-10-19",
-  "updated": "2026-11-02",
-  "revision": 2,
+  "updated": "2026-11-30",
+  "revision": 3,
   "status": "active",
   "sources": [
    {
@@ -240,6 +241,12 @@
     "title": "Key Changes - Model Context Protocol (2026-07-28)",
     "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
     "publisher": "Model Context Protocol",
+    "type": "official"
+   },
+   {
+    "title": "MCP Apps - Bringing UI Capabilities To MCP Clients",
+    "url": "https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/",
+    "publisher": "Model Context Protocol Blog",
     "type": "official"
    }
   ],
@@ -1505,7 +1512,8 @@
    "mcp-client",
    "connector",
    "tool-schema",
-   "tool-poisoning"
+   "tool-poisoning",
+   "mcp-apps"
   ],
   "topic": "agent-tools",
   "added": "2026-10-19",
@@ -6443,7 +6451,8 @@
    "ai",
    "turing-test",
    "responsible-ai",
-   "alignment"
+   "alignment",
+   "recursive-self-improvement"
   ],
   "topic": "basics-ai-concepts",
   "added": "2026-10-19",
@@ -12563,10 +12572,17 @@
   ],
   "topic": "llm-tokens-context",
   "added": "2026-10-19",
-  "updated": "2026-10-19",
-  "revision": 1,
+  "updated": "2026-11-30",
+  "revision": 2,
   "status": "active",
-  "sources": [],
+  "sources": [
+   {
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "url": "https://aclanthology.org/2024.tacl-1.9/",
+    "publisher": "Transactions of the ACL (ACL Anthology)",
+    "type": "article"
+   }
+  ],
   "papers": [
    {
     "title": "Lost in the Middle: How Language Models Use Long Contexts",
@@ -16922,10 +16938,17 @@
   ],
   "topic": "prompt-reasoning",
   "added": "2026-10-19",
-  "updated": "2026-10-19",
-  "revision": 1,
+  "updated": "2026-11-30",
+  "revision": 2,
   "status": "active",
-  "sources": [],
+  "sources": [
+   {
+    "title": "Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/592da1445a51e54a3987958b5831948f-Abstract-Conference.html",
+    "publisher": "ICLR 2024",
+    "type": "article"
+   }
+  ],
   "papers": [
    {
     "title": "Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models",
@@ -18066,10 +18089,17 @@
   ],
   "topic": "rag-advanced",
   "added": "2026-10-19",
-  "updated": "2026-10-19",
-  "revision": 1,
+  "updated": "2026-11-30",
+  "revision": 2,
   "status": "active",
-  "sources": [],
+  "sources": [
+   {
+    "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+    "url": "https://aclanthology.org/2023.acl-long.99",
+    "publisher": "ACL 2023 (ACL Anthology)",
+    "type": "article"
+   }
+  ],
   "papers": [
    {
     "title": "HyDE 기반 멀티 홉 검색 기법을 활용한 검색 성능 향상 방안",
@@ -19694,7 +19724,8 @@
    "pii-masking",
    "data-exfiltration",
    "on-premise",
-   "training-data"
+   "training-data",
+   "confidential-computing"
   ],
   "topic": "safety-data-protection",
   "added": "2026-10-19",
@@ -19748,7 +19779,8 @@
    "deepfake",
    "generative-ai",
    "ai-basic-act-korea",
-   "eu-ai-act"
+   "eu-ai-act",
+   "ai-content-detection"
   ],
   "topic": "safety-transparency",
   "added": "2026-10-19",
@@ -21518,7 +21550,8 @@
    "agent-identity",
    "data-exfiltration",
    "agent-permissions",
-   "air-gapped-deployment"
+   "air-gapped-deployment",
+   "confidential-computing"
   ],
   "topic": "safety-security",
   "added": "2026-11-16",
@@ -21562,5 +21595,163 @@
     "region": "kr"
    }
   ]
+ },
+ {
+  "id": "mcp-apps",
+  "ko": "MCP 앱",
+  "en": "MCP Apps",
+  "abbr": "",
+  "cat": "agent",
+  "topic": "agent-tools",
+  "level": 2,
+  "easy": "MCP 서버가 텍스트 답변 대신 버튼·표·차트 같은 대화형 화면을 AI 채팅창 안에 띄울 수 있게 하는 MCP 공식 확장이다.",
+  "deep": "2025년 11월 제안(SEP-1865)돼 2026년 1월 26일 MCP의 첫 공식 확장으로 채택됐다. 도구 정의의 _meta.ui.resourceUri가 ui:// 리소스를 가리키면, 호스트가 해당 HTML(필요한 JS·CSS 포함)을 받아 샌드박스 iframe 안에 렌더링한다. 화면과 호스트는 postMessage 위의 JSON-RPC로 통신하며 tools/call 같은 기존 메서드와 ui/initialize 등 UI 전용 메서드를 쓴다. 샌드박스가 상위 페이지의 DOM·쿠키·저장소 접근을 막고, 화면이 쓸 수 있는 권한과 CSP는 _meta.ui에 선언하되 최종 허용은 호스트가 결정한다.",
+  "example": "여신 담당자가 채팅으로 한도 조회를 요청하면 사내 MCP 서버가 고객별 한도·사용률 표와 조정 요청 버튼이 있는 화면을 대화창 안에 띄운다.",
+  "related": [
+   "mcp",
+   "mcp-server",
+   "mcp-client",
+   "tool-use",
+   "connector"
+  ],
+  "added": "2026-11-30",
+  "updated": "2026-11-30",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "MCP Apps - Bringing UI Capabilities To MCP Clients",
+    "url": "https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/",
+    "publisher": "Model Context Protocol Blog",
+    "type": "official"
+   },
+   {
+    "title": "MCP Apps",
+    "url": "https://modelcontextprotocol.io/docs/extensions/apps",
+    "publisher": "Model Context Protocol",
+    "type": "docs"
+   },
+   {
+    "title": "modelcontextprotocol/ext-apps",
+    "url": "https://github.com/modelcontextprotocol/ext-apps",
+    "publisher": "GitHub (Model Context Protocol)",
+    "type": "docs"
+   }
+  ],
+  "papers": []
+ },
+ {
+  "id": "ai-content-detection",
+  "ko": "AI 생성물 탐지",
+  "en": "AI Content Detection",
+  "abbr": "",
+  "cat": "safety",
+  "topic": "safety-transparency",
+  "level": 1,
+  "easy": "글·이미지 등이 사람이 아니라 AI로 만들어졌는지 판별하려는 기술이다. 결과는 확률 추정이라 틀릴 수 있다.",
+  "deep": "생성 모델이 쓴 문장이 가진 통계적 특징(낮은 혼란도, 확률 곡률 등)을 분류기나 무학습(zero-shot) 방식으로 판별한다. 2023년 14개 탐지 도구를 비교한 연구에서 모든 도구의 정확도가 80%를 밑돌았고, 의역·재작성에 약하며 비원어민 글을 AI 작성으로 잘못 판정하는 오탐 문제가 반복 보고됐다. 그래서 사후 탐지보다 생성 단계에서 신호를 심는 워터마킹, 생성 이력을 기록하는 콘텐츠 출처 증명(C2PA)과 함께 쓰고, 탐지 점수는 판단의 보조 근거로만 다룬다.",
+  "example": "채용 서류 심사에서 AI 탐지 점수가 높게 나와도 바로 불이익을 주지 않고, 면접 확인 등 추가 절차를 거치도록 기준을 정한다.",
+  "related": [
+   "watermarking",
+   "content-provenance",
+   "ai-generated-content-labeling",
+   "deepfake"
+  ],
+  "added": "2026-11-30",
+  "updated": "2026-11-30",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "Artificial intelligence content detection",
+    "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_content_detection",
+    "publisher": "Wikipedia",
+    "type": "encyclopedia"
+   }
+  ],
+  "papers": [
+   {
+    "title": "DetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature",
+    "title_ko": "DetectGPT: 확률 곡률을 이용한 무학습 기계 생성 텍스트 탐지",
+    "authors": "Mitchell et al.",
+    "year": 2023,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2301.11305",
+    "region": "intl"
+   },
+   {
+    "title": "A Watermark for Large Language Models",
+    "title_ko": "대규모 언어 모델을 위한 워터마크",
+    "authors": "Kirchenbauer et al.",
+    "year": 2023,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2301.10226",
+    "region": "intl"
+   }
+  ]
+ },
+ {
+  "id": "confidential-computing",
+  "ko": "기밀 컴퓨팅",
+  "en": "Confidential Computing",
+  "abbr": "",
+  "cat": "safety",
+  "topic": "safety-data-protection",
+  "level": 2,
+  "easy": "데이터를 저장·전송할 때뿐 아니라 계산하는 순간에도 하드웨어로 격리해, 클라우드 운영자조차 내용을 볼 수 없게 하는 보안 기술이다.",
+  "deep": "CPU·GPU가 제공하는 하드웨어 기반 신뢰 실행 환경(TEE) 안에서 데이터와 모델을 암호화된 메모리로 처리해 '사용 중 데이터'를 보호한다. 작업 전 원격 증명(attestation)으로 실행 환경이 진짜 하드웨어와 승인된 소프트웨어인지 암호학적으로 확인한 뒤에야 복호화 키를 넘긴다. CPU 쪽 기술에 더해 NVIDIA Hopper·Blackwell 이후 GPU가 GPU 기반 TEE를 지원하면서 LLM 추론·학습에도 적용되고 있으며, 외부 클라우드에서 민감 데이터나 독점 모델을 다룰 때 대안 통제수단으로 거론된다. 성능 부담과 증명 체계 운영이 실무 과제다.",
+  "example": "은행이 외부 클라우드 GPU에서 고객 상담 기록을 요약할 때, 원격 증명이 통과된 기밀 컴퓨팅 환경에만 복호화 키를 내준다.",
+  "related": [
+   "data-privacy",
+   "zero-trust",
+   "private-cloud",
+   "gpu",
+   "data-exfiltration"
+  ],
+  "added": "2026-11-30",
+  "updated": "2026-11-30",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "What Is Confidential Computing? | NVIDIA Glossary",
+    "url": "https://www.nvidia.com/en-us/glossary/confidential-computing/",
+    "publisher": "NVIDIA",
+    "type": "guide"
+   }
+  ],
+  "papers": []
+ },
+ {
+  "id": "recursive-self-improvement",
+  "ko": "재귀적 자기 개선",
+  "en": "Recursive Self-Improvement",
+  "abbr": "RSI",
+  "cat": "basics",
+  "topic": "basics-ai-concepts",
+  "level": 1,
+  "easy": "AI가 스스로 더 나은 AI를 만들고, 그렇게 나온 AI가 다시 더 나은 AI를 만드는 순환을 말한다. AGI·초지능 논의에서 자주 나온다.",
+  "deep": "1960년대 I. J. Good이 제시한 '지능 폭발' 개념에서 출발해, 사람의 개입 없이 AI가 자기 설계·학습 방법을 개선하는 과정이 반복되면 능력이 급격히 커질 수 있다는 가설이다. 현재는 코딩 에이전트가 실험 코드 작성·학습 데이터 생성·커널 최적화 같은 AI 연구개발 작업 일부를 자동화하는 형태로 부분적으로 나타나며, 프런티어 AI 기업의 안전 정책은 AI 연구개발 자동화 역량을 별도 위험 기준으로 두고 점검한다. 실제로 지속적인 자기 개선이 가능한지, 얼마나 빠를지는 논쟁 중이다.",
+  "example": "AI 위험관리 위원회가 도입 검토 중인 모델의 시스템 카드에서 AI 연구개발 자동화 역량 평가 결과를 확인한다.",
+  "related": [
+   "agi",
+   "frontier-model",
+   "responsible-scaling-policy",
+   "alignment",
+   "coding-agent"
+  ],
+  "added": "2026-11-30",
+  "updated": "2026-11-30",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "Recursive self-improvement",
+    "url": "https://en.wikipedia.org/wiki/Recursive_self-improvement",
+    "publisher": "Wikipedia",
+    "type": "encyclopedia"
+   }
+  ],
+  "papers": []
  }
 ]

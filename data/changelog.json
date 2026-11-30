@@ -2638,5 +2638,53 @@
   "id": "grouped-query-attention",
   "type": "updated",
   "summary": "출처 보강"
+ },
+ {
+  "date": "2026-11-30",
+  "id": "mcp-apps",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-11-30",
+  "id": "ai-content-detection",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-11-30",
+  "id": "confidential-computing",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-11-30",
+  "id": "recursive-self-improvement",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-11-30",
+  "id": "mcp",
+  "type": "updated",
+  "summary": "2026년 1월 MCP Apps(대화형 UI)가 첫 공식 확장으로 채택된 사실 반영"
+ },
+ {
+  "date": "2026-11-30",
+  "id": "lost-in-the-middle",
+  "type": "updated",
+  "summary": "출처 보강"
+ },
+ {
+  "date": "2026-11-30",
+  "id": "hyde",
+  "type": "updated",
+  "summary": "출처 보강"
+ },
+ {
+  "date": "2026-11-30",
+  "id": "step-back-prompting",
+  "type": "updated",
+  "summary": "출처 보강"
  }
 ]

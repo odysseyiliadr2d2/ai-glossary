@@ -15,6 +15,7 @@
      "machine-learning",
      "narrow-ai",
      "agi",
+     "recursive-self-improvement",
      "turing-test",
      "model",
      "inference",
@@ -570,7 +571,8 @@
      "llms-txt",
      "tool-schema",
      "mcp-server",
-     "mcp-client"
+     "mcp-client",
+     "mcp-apps"
     ]
    },
    {
@@ -882,7 +884,8 @@
      "data-privacy",
      "pseudonymization",
      "pii-masking",
-     "data-exfiltration"
+     "data-exfiltration",
+     "confidential-computing"
     ]
    },
    {
@@ -892,6 +895,7 @@
     "desc": "AI 생성물과 모델, 처리 과정을 드러내고 기록하는 방법이다. 표시 기술과 설명 문서, 감사 기록을 다룬다.",
     "terms": [
      "watermarking",
+     "ai-content-detection",
      "model-card",
      "audit-trail",
      "system-card",
