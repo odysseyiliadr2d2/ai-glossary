@@ -121,7 +121,7 @@ def og_tags(terms, tree, title="실무 AI 용어집", desc=None, url=SITE_URL):
     live = [t for t in terms if t["status"] == "active"]
     papers = {p["url"] for t in live for p in t.get("papers", [])}
     desc = desc or (f"실무자와 개발자를 위한 AI 용어 위키. 용어 {len(live)}개를 입문·심화 두 수준으로 풀고, "
-            f"출처와 국내·해외 논문 {len(papers)}편을 연결했다. 2주마다 업데이트.")
+            f"출처와 국내·해외 논문 {len(papers)}편을 연결했다. 매주 업데이트.")
     img = SITE_URL + "og-image.png"
     tags = [
         ('property', 'og:type', 'website'), ('property', 'og:site_name', '실무 AI 용어집'),

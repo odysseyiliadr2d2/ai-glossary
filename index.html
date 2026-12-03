@@ -6,7 +6,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="실무 AI 용어집">
 <meta property="og:title" content="실무 AI 용어집">
-<meta property="og:description" content="실무자와 개발자를 위한 AI 용어 위키. 용어 435개를 입문·심화 두 수준으로 풀고, 출처와 국내·해외 논문 517편을 연결했다. 2주마다 업데이트.">
+<meta property="og:description" content="실무자와 개발자를 위한 AI 용어 위키. 용어 435개를 입문·심화 두 수준으로 풀고, 출처와 국내·해외 논문 517편을 연결했다. 매주 업데이트.">
 <meta property="og:url" content="https://odysseyiliadr2d2.github.io/ai-glossary/">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="https://odysseyiliadr2d2.github.io/ai-glossary/og-image.png">
@@ -15,7 +15,7 @@
 <meta property="og:image:alt" content="실무 AI 용어집 대표 이미지">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="실무 AI 용어집">
-<meta name="twitter:description" content="실무자와 개발자를 위한 AI 용어 위키. 용어 435개를 입문·심화 두 수준으로 풀고, 출처와 국내·해외 논문 517편을 연결했다. 2주마다 업데이트.">
+<meta name="twitter:description" content="실무자와 개발자를 위한 AI 용어 위키. 용어 435개를 입문·심화 두 수준으로 풀고, 출처와 국내·해외 논문 517편을 연결했다. 매주 업데이트.">
 <meta name="twitter:image" content="https://odysseyiliadr2d2.github.io/ai-glossary/og-image.png">
 <link rel="canonical" href="https://odysseyiliadr2d2.github.io/ai-glossary/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233d35b8'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='26' fill='%23ffd84d' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
@@ -522,9 +522,9 @@ function termCard(t, o = {}) {
 }
 function weekdayOf(d) { const [y, m, dd] = d.split("-").map(Number); return "일월화수목금토"[new Date(Date.UTC(y, m - 1, dd)).getUTCDay()]; }
 function nextUpdate() {
-  // 기준일 2026-10-19(월)부터 2주 간격의 월요일
+  // 기준일 2026-10-19(월)부터 매주 월요일
   const base = Date.UTC(2026, 9, 19), day = 86400000, now = Date.now() + 9 * 3600000;
-  let n = base; while (n + 9 * 3600000 <= now) n += 14 * day;
+  let n = base; while (n + 9 * 3600000 <= now) n += 7 * day;
   const d = new Date(n); return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}-${String(d.getUTCDate()).padStart(2, "0")}`;
 }
 const releaseOf = d => RELEASES.find(r => r.date === d);
@@ -707,7 +707,7 @@ function viewTimeline() {
   const counts = {}; CHANGES.forEach(c => counts[c.type] = (counts[c.type] || 0) + 1);
   return `<section class="card">${crumbs("<span>타임라인</span>")}
       <h1 class="page-title">타임라인</h1>
-      <p class="lede">문서가 추가되고 고쳐진 기록을 날짜순으로 모았다. 정기 업데이트는 2주마다 월요일 오전에 반영된다. 다음 예정일은 <b class="mono">${fmtDate(nextUpdate())}</b>.</p>
+      <p class="lede">문서가 추가되고 고쳐진 기록을 날짜순으로 모았다. 정기 업데이트는 매주 월요일 오전에 반영된다. 다음 예정일은 <b class="mono">${fmtDate(nextUpdate())}</b>.</p>
       <div class="chips" id="tlFilter" style="margin-top:14px">
         <button class="chip" data-t="all" aria-pressed="${filt === "all"}">전체 <span class="n">${CHANGES.length}</span></button>
         ${Object.keys(TYPES).filter(k => counts[k]).map(k => `<button class="chip" data-t="${k}" aria-pressed="${filt === k}">${TYPES[k]} <span class="n">${counts[k]}</span></button>`).join("")}
@@ -922,7 +922,7 @@ tt.addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
   $("#heroSub").textContent = `${LIVE.length}개 용어를 입문과 심화 두 수준으로. 출처 ${SOURCE_COUNT}건, 국내·해외 논문 ${PAPERS.length}편을 함께 달았다.`;
   $("#heroStats").innerHTML = `<div><b>${LIVE.length}</b><span>문서</span></div><div><b>${PAPERS.length}</b><span>논문</span></div><div><b>${fmtDate(nextUpdate()).slice(5)}</b><span>다음 업데이트</span></div>`;
   $("#quick").innerHTML = `자주 찾는 말 ${["RAG", "파인튜닝", "AI 에이전트", "MCP", "환각", "프롬프트 엔지니어링"].map(w => `<a href="#" data-quick="${esc(w)}">${esc(w)}</a>`).join("")}`;
-  $("#foot").textContent = `${fmtDate(lastDay)} 갱신 · 문서 ${LIVE.length}개 · 출처 ${SOURCE_COUNT}건 · 논문 ${PAPERS.length}편 · 2주마다 업데이트`;
+  $("#foot").textContent = `${fmtDate(lastDay)} 갱신 · 문서 ${LIVE.length}개 · 출처 ${SOURCE_COUNT}건 · 논문 ${PAPERS.length}편 · 매주 업데이트`;
   const h = decodeURIComponent(location.hash.slice(1));
   state.route = h.startsWith("tab-") ? h.slice(4) : (h || "home");
   render();
