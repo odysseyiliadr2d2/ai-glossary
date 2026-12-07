@@ -2686,5 +2686,35 @@
   "id": "step-back-prompting",
   "type": "updated",
   "summary": "출처 보강"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "physical-ai",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "vla",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "model-routing",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "cold-start",
+  "type": "updated",
+  "summary": "출처 보강"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "gpu",
+  "type": "updated",
+  "summary": "출처 보강(국내 논문)"
  }
 ]

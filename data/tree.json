@@ -16,6 +16,7 @@
      "narrow-ai",
      "agi",
      "recursive-self-improvement",
+     "physical-ai",
      "turing-test",
      "model",
      "inference",
@@ -683,6 +684,7 @@
      "multimodal",
      "ocr",
      "vlm",
+     "vla",
      "image-captioning",
      "vqa",
      "document-ai",
@@ -779,6 +781,7 @@
      "batch-inference",
      "rate-limit",
      "model-gateway",
+     "model-routing",
      "fallback-model"
     ]
    },

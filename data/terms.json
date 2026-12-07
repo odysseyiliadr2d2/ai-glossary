@@ -2230,7 +2230,8 @@
    "vqa",
    "document-ai",
    "image-captioning",
-   "clip"
+   "clip",
+   "vla"
   ],
   "topic": "genai-vision",
   "added": "2026-10-19",
@@ -8504,8 +8505,8 @@
   ],
   "topic": "infra-hardware",
   "added": "2026-10-19",
-  "updated": "2026-10-19",
-  "revision": 1,
+  "updated": "2026-12-07",
+  "revision": 2,
   "status": "active",
   "sources": [
    {
@@ -8523,6 +8524,15 @@
     "year": null,
     "venue": "",
     "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11224365",
+    "region": "kr"
+   },
+   {
+    "title": "BERT 학습에서 GEMM 연산의 낮은 GPU 활용도 분석",
+    "title_ko": "BERT 학습에서 GEMM 연산의 낮은 GPU 활용도 분석",
+    "authors": "이선정 외",
+    "year": 2022,
+    "venue": "정보과학회 컴퓨팅의 실제 논문지",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11053888",
     "region": "kr"
    }
   ]
@@ -9553,7 +9563,8 @@
    "rate-limit",
    "vendor-lock-in",
    "observability",
-   "guardrail"
+   "guardrail",
+   "model-routing"
   ],
   "topic": "infra-traffic",
   "added": "2026-10-19",
@@ -9596,7 +9607,8 @@
    "model-gateway",
    "sla",
    "rate-limit",
-   "slm"
+   "slm",
+   "model-routing"
   ],
   "topic": "infra-traffic",
   "added": "2026-10-19",
@@ -10053,11 +10065,28 @@
   ],
   "topic": "infra-serving",
   "added": "2026-10-19",
-  "updated": "2026-10-19",
-  "revision": 1,
+  "updated": "2026-12-07",
+  "revision": 2,
   "status": "active",
-  "sources": [],
-  "papers": []
+  "sources": [
+   {
+    "title": "Operating Lambda: Performance optimization – Part 1",
+    "url": "https://aws.amazon.com/blogs/compute/operating-lambda-performance-optimization-part-1/",
+    "publisher": "AWS Compute Blog",
+    "type": "article"
+   }
+  ],
+  "papers": [
+   {
+    "title": "서버리스 플랫폼에서 연속된 콜드 스타트 완화를 위한 Pre-Warming 기법",
+    "title_ko": "서버리스 플랫폼에서 연속된 콜드 스타트 완화를 위한 Pre-Warming 기법",
+    "authors": "김세진 외",
+    "year": 2022,
+    "venue": "한국정보처리학회 ASK 2022 학술발표대회 논문집",
+    "url": "https://koreascience.or.kr/article/CFKO202220859209198.pdf",
+    "region": "kr"
+   }
+  ]
  },
  {
   "id": "ttft",
@@ -13194,7 +13223,8 @@
    "reinforcement-learning",
    "video-generation",
    "multimodal",
-   "foundation-model"
+   "foundation-model",
+   "physical-ai"
   ],
   "topic": "llm-architecture",
   "added": "2026-10-19",
@@ -21753,5 +21783,176 @@
    }
   ],
   "papers": []
+ },
+ {
+  "id": "physical-ai",
+  "ko": "피지컬 AI",
+  "en": "Physical AI",
+  "abbr": "",
+  "cat": "basics",
+  "topic": "basics-ai-concepts",
+  "level": 1,
+  "easy": "화면 속 글이나 그림이 아니라 로봇·자율주행차처럼 실제 물리 세계에서 보고, 판단하고, 움직이는 AI를 통틀어 부르는 말이다.",
+  "deep": "카메라·센서 입력으로 주변을 인식하고, 물리 법칙과 공간 관계를 추론해, 모터 제어 같은 실제 행동으로 옮기는 AI 시스템을 가리킨다. 실세계 데이터 수집이 비싸고 위험하기 때문에 시뮬레이션과 월드 모델로 만든 합성 데이터, 비전-언어-행동(VLA) 모델 같은 로봇용 파운데이션 모델이 핵심 구성 요소로 쓰인다. 텍스트 생성과 달리 오작동이 곧 물리적 사고로 이어질 수 있어 안전 검증과 사람의 감독 체계가 함께 요구된다.",
+  "example": "물류센터가 상품 집기·포장 로봇에 피지컬 AI를 도입하기 전, 시뮬레이션에서 수천 가지 상자 배치로 먼저 학습·검증한다.",
+  "related": [
+   "world-model",
+   "vla",
+   "edge-ai",
+   "synthetic-data",
+   "foundation-model"
+  ],
+  "added": "2026-12-07",
+  "updated": "2026-12-07",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "What is Physical AI? | NVIDIA Glossary",
+    "url": "https://www.nvidia.com/en-us/glossary/generative-physical-ai/",
+    "publisher": "NVIDIA",
+    "type": "guide"
+   }
+  ],
+  "papers": [
+   {
+    "title": "Physical AI의 최근 연구 동향과 발전 방향에 대한 연구",
+    "title_ko": "Physical AI의 최근 연구 동향과 발전 방향에 대한 연구",
+    "authors": "김종훈 외",
+    "year": 2025,
+    "venue": "사물인터넷융복합논문지",
+    "url": "https://koreascience.kr/article/JAKO202527443233738.page",
+    "region": "kr"
+   },
+   {
+    "title": "피지컬AI 역량에 따른 로봇산업의 유형과 글로벌 성장전략",
+    "title_ko": "피지컬AI 역량에 따른 로봇산업의 유형과 글로벌 성장전략",
+    "authors": "이상호 외",
+    "year": 2026,
+    "venue": "사물인터넷융복합논문지",
+    "url": "https://journal.kci.go.kr/kiots/archive/articlePdf?artiId=ART003399309",
+    "region": "kr"
+   },
+   {
+    "title": "Cosmos World Foundation Model Platform for Physical AI",
+    "title_ko": "피지컬 AI를 위한 Cosmos 월드 파운데이션 모델 플랫폼",
+    "authors": "NVIDIA et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2501.03575",
+    "region": "intl"
+   }
+  ]
+ },
+ {
+  "id": "vla",
+  "ko": "비전-언어-행동 모델",
+  "en": "Vision-Language-Action Model",
+  "abbr": "VLA",
+  "cat": "genai",
+  "topic": "genai-vision",
+  "level": 2,
+  "easy": "카메라로 본 장면과 사람의 말 지시를 함께 이해해, 로봇이 할 동작을 직접 만들어 내는 AI 모델이다.",
+  "deep": "이미지와 텍스트를 이해하는 비전-언어 모델(VLM)에 로봇 행동 데이터를 추가 학습시켜, 출력으로 관절 각도·그리퍼 개폐 같은 로봇 동작을 내도록 만든 모델이다. Google DeepMind의 RT-2(2023)는 로봇 동작을 언어 토큰처럼 표현해 웹 데이터로 배운 지식을 로봇 제어로 옮길 수 있음을 보였고, 이후 OpenVLA 같은 공개 모델이 나왔다. 처음 보는 물체·지시에 대한 일반화가 장점이지만, 실시간 제어 속도와 동작 정확도, 로봇 기종 간 이식성이 실무 과제다.",
+  "example": "제조 현장에서 작업자가 \"불량 표시가 있는 부품만 왼쪽 상자로 옮겨\"라고 말하면 VLA 기반 로봇팔이 카메라 영상을 보고 해당 부품을 골라 옮긴다.",
+  "related": [
+   "vlm",
+   "physical-ai",
+   "multimodal",
+   "world-model",
+   "fine-tuning"
+  ],
+  "added": "2026-12-07",
+  "updated": "2026-12-07",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "RT-2: New model translates vision and language into action",
+    "url": "https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/",
+    "publisher": "Google DeepMind",
+    "type": "official"
+   }
+  ],
+  "papers": [
+   {
+    "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+    "title_ko": "RT-2: 비전-언어-행동 모델로 웹 지식을 로봇 제어에 옮기기",
+    "authors": "Brohan et al.",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2307.15818",
+    "region": "intl"
+   },
+   {
+    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+    "title_ko": "OpenVLA: 오픈소스 비전-언어-행동 모델",
+    "authors": "Kim et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2406.09246",
+    "region": "intl"
+   },
+   {
+    "title": "로봇 조작에서의 시각-언어 모델 기술",
+    "title_ko": "로봇 조작에서의 시각-언어 모델 기술",
+    "authors": "김건국 외",
+    "year": 2024,
+    "venue": "제어로봇시스템학회지",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11745387",
+    "region": "kr"
+   },
+   {
+    "title": "로봇 작업 셀 내 전역 물리 환경 인지를 통한 VLA 전략 선택 프레임워크",
+    "title_ko": "로봇 작업 셀 내 전역 물리 환경 인지를 통한 VLA 전략 선택 프레임워크",
+    "authors": "최윤서 외",
+    "year": 2026,
+    "venue": "한국정보기술학회논문지",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12752819",
+    "region": "kr"
+   }
+  ]
+ },
+ {
+  "id": "model-routing",
+  "ko": "모델 라우팅",
+  "en": "Model Routing",
+  "abbr": "",
+  "cat": "infra",
+  "topic": "infra-traffic",
+  "level": 2,
+  "easy": "질문마다 난이도를 보고, 쉬운 건 저렴한 모델에, 어려운 건 성능 좋은 모델에 자동으로 나눠 보내 비용과 품질을 함께 잡는 방법이다.",
+  "deep": "라우터가 요청 내용을 분석해 후보 모델별 예상 응답 품질과 비용·지연을 추정하고, 기준을 만족하는 가장 경제적인 모델로 요청을 보낸다. 규칙 기반(작업 유형·데이터 등급별 지정)과 학습 기반(선호 데이터로 라우터 모델을 학습, 예: RouteLLM) 방식이 있으며, 클라우드 관리형 서비스로도 제공된다. 모델 게이트웨이의 핵심 기능 중 하나이고, 라우터 오판으로 어려운 질문이 작은 모델로 가면 품질이 떨어지므로 품질 지표와 폴백을 함께 운영한다.",
+  "example": "카드사 상담 챗봇이 단순 결제일 문의는 경량 모델로, 분쟁·민원 상담은 고성능 모델로 보내 월 API 비용을 줄인다.",
+  "related": [
+   "model-gateway",
+   "fallback-model",
+   "token-cost",
+   "slm",
+   "latency"
+  ],
+  "added": "2026-12-07",
+  "updated": "2026-12-07",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "Understanding intelligent prompt routing in Amazon Bedrock - Amazon Bedrock",
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-routing.html",
+    "publisher": "Amazon Web Services",
+    "type": "docs"
+   }
+  ],
+  "papers": [
+   {
+    "title": "RouteLLM: Learning to Route LLMs from Preference Data",
+    "title_ko": "RouteLLM: 선호 데이터로 LLM 라우팅 학습하기",
+    "authors": "Ong et al.",
+    "year": 2025,
+    "venue": "ICLR 2025",
+    "url": "https://arxiv.org/abs/2406.18665",
+    "region": "intl"
+   }
+  ]
  }
 ]
