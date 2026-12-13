@@ -567,6 +567,7 @@
     "terms": [
      "tool-use",
      "function-calling",
+     "programmatic-tool-calling",
      "mcp",
      "connector",
      "llms-txt",
@@ -585,7 +586,9 @@
      "memory-agent",
      "agent-skills",
      "agent-state",
+     "agent-harness",
      "long-running-task",
+     "durable-execution",
      "agents-md",
      "retry-fallback"
     ]

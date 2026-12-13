@@ -2716,5 +2716,29 @@
   "id": "gpu",
   "type": "updated",
   "summary": "출처 보강(국내 논문)"
+ },
+ {
+  "date": "2026-12-14",
+  "id": "programmatic-tool-calling",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-12-14",
+  "id": "agent-harness",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-12-14",
+  "id": "durable-execution",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-12-14",
+  "id": "ai-basic-act-korea",
+  "type": "updated",
+  "summary": "국내 논문 보강(KCI 등재 2편)"
  }
 ]
