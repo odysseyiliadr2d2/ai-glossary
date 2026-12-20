@@ -855,6 +855,7 @@
      "golden-dataset",
      "human-evaluation",
      "llm-as-judge",
+     "evaluation-awareness",
      "regression-testing",
      "offline-online-eval",
      "swe-bench"
@@ -878,7 +879,8 @@
      "backdoor-attack",
      "adversarial-attack",
      "model-extraction",
-     "zero-trust"
+     "zero-trust",
+     "post-quantum-cryptography"
     ]
    },
    {
@@ -891,6 +893,7 @@
      "pseudonymization",
      "pii-masking",
      "data-exfiltration",
+     "zero-data-retention",
      "confidential-computing"
     ]
    },

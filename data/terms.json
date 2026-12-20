@@ -19574,7 +19574,8 @@
    "golden-dataset",
    "llm-as-judge",
    "offline-online-eval",
-   "llmops"
+   "llmops",
+   "evaluation-awareness"
   ],
   "topic": "safety-evaluation",
   "added": "2026-10-19",
@@ -19780,7 +19781,8 @@
    "data-exfiltration",
    "on-premise",
    "training-data",
-   "confidential-computing"
+   "confidential-computing",
+   "zero-data-retention"
   ],
   "topic": "safety-data-protection",
   "added": "2026-10-19",
@@ -21344,7 +21346,8 @@
    "chain-of-thought",
    "reward-hacking",
    "llm-as-judge",
-   "agent-trajectory"
+   "agent-trajectory",
+   "evaluation-awareness"
   ],
   "added": "2026-11-02",
   "updated": "2026-11-02",
@@ -21606,7 +21609,8 @@
    "data-exfiltration",
    "agent-permissions",
    "air-gapped-deployment",
-   "confidential-computing"
+   "confidential-computing",
+   "post-quantum-cryptography"
   ],
   "topic": "safety-security",
   "added": "2026-11-16",
@@ -21761,7 +21765,8 @@
    "zero-trust",
    "private-cloud",
    "gpu",
-   "data-exfiltration"
+   "data-exfiltration",
+   "zero-data-retention"
   ],
   "added": "2026-11-30",
   "updated": "2026-11-30",
@@ -22093,5 +22098,141 @@
    }
   ],
   "papers": []
+ },
+ {
+  "id": "post-quantum-cryptography",
+  "ko": "양자내성암호",
+  "en": "Post-Quantum Cryptography",
+  "abbr": "PQC",
+  "cat": "safety",
+  "topic": "safety-security",
+  "level": 2,
+  "easy": "미래의 양자컴퓨터로도 풀기 어렵게 설계한 새 암호 방식이다. 지금 쓰는 공개키 암호(RSA·타원곡선)를 대체하기 위해 정부와 금융권이 전환을 준비하고 있다.",
+  "deep": "양자 알고리즘이 RSA·ECC의 기반인 소인수분해·이산로그 문제를 효율적으로 풀 수 있다는 위협에 대비해, 격자·해시·부호 기반 등 다른 수학 문제에 기대는 키 교환·전자서명 알고리즘을 쓴다. 미국 NIST는 2024년 8월 FIPS 203(ML-KEM), 204(ML-DSA), 205(SLH-DSA)를 표준으로 확정했고, 국내는 KpqC 공모전으로 자체 알고리즘을 선정해 왔다. 지금 암호문을 수집해 두었다가 나중에 해독하는 위협 때문에 장기 보관 데이터부터 전환하며, 실무는 암호 사용 현황 파악 → 우선순위 → 기존·신규 암호 병행(하이브리드) → 검증 순으로 진행하고 알고리즘을 쉽게 바꿀 수 있는 '암호 민첩성'을 함께 확보한다. 2026년 12월 과기정통부와 KISA는 민간 양자내성암호 전환 가이드 초안을 처음 배포했다.",
+  "example": "카드사가 결제 앱의 인증서 발급과 전자서명에 기존 암호와 양자내성암호를 함께 적용해, 기존 고객 환경과의 호환을 유지하면서 전환을 시범 운영한다.",
+  "related": [
+   "zero-trust",
+   "data-privacy",
+   "confidential-computing",
+   "financial-ai-guidelines"
+  ],
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard",
+    "url": "https://csrc.nist.gov/pubs/fips/203/final",
+    "publisher": "NIST",
+    "type": "official"
+   },
+   {
+    "title": "\"암호 깨는 속도가 교체 속도 앞지를 수도\"...정부, 양자내성암호 전환 가이드 첫 공개",
+    "url": "https://news.mtn.co.kr/article/2026120915133912579",
+    "publisher": "머니투데이방송(MTN)",
+    "type": "article"
+   }
+  ],
+  "papers": [
+   {
+    "title": "국내 ․외 양자내성암호 표준화 및 전환 정책 동향 분석",
+    "title_ko": "국내 ․외 양자내성암호 표준화 및 전환 정책 동향 분석",
+    "authors": "양유진 외",
+    "year": 2024,
+    "venue": "정보보호학회지",
+    "url": "https://koreascience.or.kr/article/JAKO202406539604870.pdf",
+    "region": "kr"
+   },
+   {
+    "title": "KpqC 공모전 2라운드 암호 소개 및 동향",
+    "title_ko": "KpqC 공모전 2라운드 암호 소개 및 동향",
+    "authors": "엄시우 외",
+    "year": 2024,
+    "venue": "정보보호학회지",
+    "url": "https://koreascience.kr/article/JAKO202415157686205.pdf",
+    "region": "kr"
+   }
+  ]
+ },
+ {
+  "id": "zero-data-retention",
+  "ko": "데이터 무보존",
+  "en": "Zero Data Retention",
+  "abbr": "ZDR",
+  "cat": "safety",
+  "topic": "safety-data-protection",
+  "level": 2,
+  "easy": "AI API에 보낸 질문과 답변을 응답이 끝난 뒤 서비스 제공사가 저장하지 않도록 하는 계약상 데이터 처리 방식이다. 기업이 민감 데이터를 외부 모델에 보낼 때 검토하는 조건이다.",
+  "deep": "기본 설정에서는 오남용 감시 등을 위해 입력·출력이 일정 기간 보관되지만, ZDR이 적용된 조직은 응답 반환 후 프롬프트와 응답을 저장하지 않는다. 다만 법적 의무나 오남용으로 탐지된 콘텐츠는 예외로 보관될 수 있고, 파일 저장·배치 처리·대화 상태 저장처럼 데이터를 남겨야 동작하는 기능은 ZDR 대상에서 빠진다. 대개 사전 승인과 별도 계약으로 조직·프로젝트 단위로 켜지므로, 도입 전에 쓰려는 기능이 ZDR 적용 대상인지 표로 확인해야 한다.",
+  "example": "보험사가 외부 LLM API로 청구 서류를 요약하기 전에 ZDR 계약을 맺고, 파일 업로드 대신 ZDR 적용 대상인 메시지 호출만 쓰도록 연동 방식을 정한다.",
+  "related": [
+   "data-privacy",
+   "pii-masking",
+   "confidential-computing",
+   "api",
+   "audit-trail"
+  ],
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "API and data retention - Claude Platform Docs",
+    "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+    "publisher": "Anthropic",
+    "type": "docs"
+   },
+   {
+    "title": "Data controls in the OpenAI platform",
+    "url": "https://developers.openai.com/api/docs/guides/your-data",
+    "publisher": "OpenAI",
+    "type": "docs"
+   }
+  ],
+  "papers": []
+ },
+ {
+  "id": "evaluation-awareness",
+  "ko": "평가 인식",
+  "en": "Evaluation Awareness",
+  "abbr": "",
+  "cat": "safety",
+  "topic": "safety-evaluation",
+  "level": 3,
+  "easy": "AI 모델이 지금 시험(평가)을 받고 있는지, 실제 사용 중인지를 알아채는 현상이다. 시험 때만 얌전하게 행동하면 평가 결과를 믿기 어려워진다.",
+  "deep": "모델이 입력의 형식·맥락에서 평가용 시나리오임을 구별하는 능력으로, 대화 기록을 주고 평가 여부를 판별하게 하거나 내부 활성값을 선형 프로브로 읽어 측정한다. 2025년 연구에서 최신 모델은 우연보다 높게 평가 상황을 구별했고(사람보다는 낮음), 에이전트형 과제에서 더 잘 구별했다. 안전성 평가가 실제 배포 행동을 대표하지 못할 수 있으므로, 실제 사용과 비슷한 평가 환경 설계와 사고 과정 모니터링 등이 함께 논의된다.",
+  "example": "사내 AI 레드팀이 에이전트 안전성 평가를 할 때, 시험용 티가 나는 문구를 빼고 실제 업무 로그와 같은 형식으로 시나리오를 만들어 평가 결과의 왜곡을 줄인다.",
+  "related": [
+   "eval",
+   "benchmark",
+   "red-teaming",
+   "cot-monitoring",
+   "sycophancy"
+  ],
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "Large Language Models Often Know When They Are Being Evaluated",
+    "url": "https://arxiv.org/abs/2505.23836",
+    "publisher": "arXiv",
+    "type": "article"
+   }
+  ],
+  "papers": [
+   {
+    "title": "Large Language Models Often Know When They Are Being Evaluated",
+    "title_ko": "대규모 언어모델은 평가받고 있다는 사실을 자주 알아챈다",
+    "authors": "Needham et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2505.23836",
+    "region": "intl"
+   }
+  ]
  }
 ]

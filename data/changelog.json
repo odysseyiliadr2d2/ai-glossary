@@ -2740,5 +2740,23 @@
   "id": "ai-basic-act-korea",
   "type": "updated",
   "summary": "국내 논문 보강(KCI 등재 2편)"
+ },
+ {
+  "date": "2026-12-21",
+  "id": "post-quantum-cryptography",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-12-21",
+  "id": "zero-data-retention",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-12-21",
+  "id": "evaluation-awareness",
+  "type": "added",
+  "summary": "최초 수록"
  }
 ]
