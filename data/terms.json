@@ -1267,7 +1267,8 @@
    "guardrail",
    "ai-governance",
    "agentic-commerce",
-   "agent-identity"
+   "agent-identity",
+   "agent-security-oversight"
   ],
   "topic": "agent-governance",
   "added": "2026-10-19",
@@ -11793,7 +11794,8 @@
    "model-size",
    "parameter",
    "inference-serving",
-   "scaling-law"
+   "scaling-law",
+   "looped-transformer"
   ],
   "topic": "llm-architecture",
   "added": "2026-10-19",
@@ -12165,10 +12167,17 @@
   ],
   "topic": "llm-concepts",
   "added": "2026-10-19",
-  "updated": "2026-10-19",
-  "revision": 1,
+  "updated": "2026-12-28",
+  "revision": 2,
   "status": "active",
-  "sources": [],
+  "sources": [
+   {
+    "title": "Examining Emergent Abilities in Large Language Models",
+    "url": "https://hai.stanford.edu/news/examining-emergent-abilities-large-language-models",
+    "publisher": "Stanford HAI",
+    "type": "article"
+   }
+  ],
   "papers": [
    {
     "title": "Emergent Abilities of Large Language Models",
@@ -16336,7 +16345,8 @@
    "thinking-budget",
    "self-consistency",
    "scaling-law",
-   "inference"
+   "inference",
+   "looped-transformer"
   ],
   "topic": "prompt-reasoning",
   "added": "2026-10-19",
@@ -19166,7 +19176,8 @@
    "pii-masking",
    "prompt-injection",
    "jailbreak",
-   "responsible-ai"
+   "responsible-ai",
+   "agent-security-oversight"
   ],
   "topic": "safety-security",
   "added": "2026-10-19",
@@ -22234,5 +22245,94 @@
     "region": "intl"
    }
   ]
+ },
+ {
+  "id": "looped-transformer",
+  "ko": "루프 트랜스포머",
+  "en": "Looped Transformer",
+  "abbr": "",
+  "cat": "llm",
+  "topic": "llm-architecture",
+  "level": 3,
+  "easy": "같은 층(레이어)을 한 번 더 통과시켜, 파라미터를 늘리지 않고 모델을 더 깊게 쓰는 구조다. 모델 크기는 그대로 두고 계산을 더 써서 성능을 끌어올리는 방식이다.",
+  "deep": "트랜스포머 블록의 가중치를 공유한 채 여러 번 반복 적용해 유효 깊이를 늘린다. 2018년 Universal Transformer가 층을 반복하는 순환 구조를 제안했고, 2026년 12월 공개된 GLM-5.4는 디코더 78개 층 가운데 가운데 28개 층(26~53번)을 두 번 실행해 토큰마다 106개 층을 거친다. 반복 횟수만큼 저장 파라미터는 늘지 않지만 토큰당 연산량과 KV 캐시가 늘어, 서빙 엔진이 반복 구간의 KV 캐시를 따로 관리해야 한다. 연구에서는 반복 횟수를 늘릴수록 이득이 줄거나 학습이 불안정해질 수 있어, 반복할 구간과 횟수를 정하는 것이 설계의 핵심으로 꼽힌다.",
+  "example": "사내 GPU 메모리가 부족한 은행 AI팀이 같은 크기의 일반 모델과 루프 구조 모델을 비교해, 메모리 사용량은 비슷하지만 토큰당 지연 시간과 KV 캐시가 늘어나는지 측정한 뒤 배치 크기를 다시 정한다.",
+  "related": [
+   "transformer",
+   "decoder-only-model",
+   "moe",
+   "kv-cache",
+   "test-time-compute"
+  ],
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+    "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+    "publisher": "vLLM Project",
+    "type": "docs"
+   },
+   {
+    "title": "GLM-5.4 Architecture",
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/models/glm-5-4/",
+    "publisher": "Sebastian Raschka",
+    "type": "guide"
+   }
+  ],
+  "papers": [
+   {
+    "title": "Universal Transformers",
+    "title_ko": "유니버설 트랜스포머",
+    "authors": "Dehghani et al.",
+    "year": 2018,
+    "venue": "ICLR 2019",
+    "url": "https://arxiv.org/abs/1807.03819",
+    "region": "intl"
+   },
+   {
+    "title": "How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference",
+    "title_ko": "트랜스포머를 반복하는 방법: 반복 스케일링, 반복별 특화, 병렬 추론",
+    "authors": "Ekbote et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2610.40325",
+    "region": "intl"
+   }
+  ]
+ },
+ {
+  "id": "agent-security-oversight",
+  "ko": "에이전트 보안 감독",
+  "en": "Agent Security Oversight",
+  "abbr": "",
+  "cat": "agent",
+  "topic": "agent-governance",
+  "level": 2,
+  "easy": "AI 에이전트가 명령을 실행하기 직전에 그 행동이 안전한지 실시간으로 검사해 허용·확인 요청·차단을 정하는 장치다. 사람이 모든 단계를 지켜보지 않아도 위험한 행동을 막기 위해 쓴다.",
+  "deep": "에이전트의 도구 호출·명령 실행·외부 전송을 실행 전에 가로채 판정한다. Google DeepMind가 2026년 12월 공개한 방식은 대부분의 판정을 코드로 된 결정론적 규칙으로 처리하고, 규칙만으로 판단하기 어려운 열린 행동에만 LLM 판정(LLM-as-judge)을 선택적으로 쓰는 혼합형이며, 결과는 허용(Allow)·확인 요청(Ask)·거부(Deny)로 나온다. 세션 안에서 파일과 데이터가 어디서 왔는지 추적해 여러 단계에 걸친 공격을 잡고, 알려진 악성 패키지 실행이나 되돌리기 어려운 삭제 명령을 막는다. 규칙만 쓰면 새로운 행동을 놓치고, AI 감시만 쓰면 감시 모델 자체가 속을 수 있다는 점이 혼합형을 쓰는 이유다.",
+  "example": "증권사가 코딩 에이전트에 보안 감독 계층을 붙여, 사내 저장소 조회는 자동 허용하고 처음 보는 외부 도메인으로 데이터를 보내는 명령은 담당자 확인을 받게 하며, 운영 DB 삭제 명령은 바로 차단한다.",
+  "related": [
+   "agent-permissions",
+   "human-in-the-loop",
+   "agent-sandbox",
+   "prompt-injection",
+   "llm-as-judge"
+  ],
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "revision": 1,
+  "status": "active",
+  "sources": [
+   {
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "publisher": "Google DeepMind",
+    "type": "official"
+   }
+  ],
+  "papers": []
  }
 ]

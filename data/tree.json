@@ -264,6 +264,7 @@
      "grouped-query-attention",
      "ssm",
      "hybrid-model",
+     "looped-transformer",
      "world-model"
     ]
    }
@@ -631,6 +632,7 @@
      "agent-identity",
      "autonomy-level",
      "agent-sandbox",
+     "agent-security-oversight",
      "agent-evaluation",
      "agent-trajectory"
     ]

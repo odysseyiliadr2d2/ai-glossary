@@ -2758,5 +2758,23 @@
   "id": "evaluation-awareness",
   "type": "added",
   "summary": "최초 수록"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "looped-transformer",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "agent-security-oversight",
+  "type": "added",
+  "summary": "최초 수록"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "emergent-abilities",
+  "type": "updated",
+  "summary": "출처 보강"
  }
 ]
